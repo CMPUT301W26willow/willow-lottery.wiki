@@ -19,6 +19,8 @@ regarding US 02.05.02
 US 02.06.04 
 > Timeout function basically, organizer sets deadline to accept/ decline attendance.
 
+CRC cards
+>  Go through user stories and think of what classes cover each 
 
 - Waitlist and accepted list are exclusive, participants cant be on both
 - Put user stories into issues, then create sub issues to divide into workable chunks
@@ -26,4 +28,3 @@ US 02.06.04
 - Regarding the Deadline, we are allowed to set a final deadline where it auto-closes without Organiser intervention
 - For figma we can combine the cards and the ui mockup to make a use mockup- storyboard it 
 - Story board should be exhaustive and cover everything in the user stories.
-CRC cards- Go through user stories and think of what classes cover each 
