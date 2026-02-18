@@ -11,70 +11,70 @@ Title: Leave Waiting List
 Story: As an entrant, I want to leave the waiting list for a specific event so that I can withdraw my participation.
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.01.03
 
 Title: View Available Events
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.02.01
 
 Title: Provide Personal Information
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.02.04
 
 Title: Delete Profile
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.04.01
 
 Title: Receive Win Notification
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.04.02
 
 Title: Receive Lose Notification
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.05.01
 
 Title: Replacement Opportunity
 Story Points: 8
 Risk: High
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.05.02
 
 Title: Accept Invitation
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.05.05
 
 Title: View Lottery Criteria
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-01.07.01
 
 Title: Device Identification
 Story Points: 5
 Risk: High
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 ORGANIZER STORIES
 *US-02.01.01
@@ -82,28 +82,28 @@ ORGANIZER STORIES
 Title: Create Event and Generate QR Code
 Story Points: 8
 Risk: High
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.01.04
 
 Title: Set Registration Period
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.02.01
 
 Title: View Waiting List
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.03.01
 
 Title: Limit Waiting List Size
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.04.02
 
@@ -117,28 +117,28 @@ Release: Half-way checkpoint ✅
 Title: Notify Selected Entrants
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.06.01
 
 Title: View Chosen Entrants
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.06.03
 
 Title: View Final Enrolled List
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-02.06.04
 
 Title: Cancel Non-Responsive Entrants
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 ADMIN STORIES
 *US-03.01.01
@@ -146,21 +146,21 @@ ADMIN STORIES
 Title: Remove Events
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-03.03.01
 
 Title: Remove Images
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 *US-03.04.01
 
 Title: Browse Events
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint ✅
+Release: Half-way checkpoint 
 
 INTERMEDIATE — Final Release
 *US-01.01.04 – Filter Events
