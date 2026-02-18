@@ -1,45 +1,48 @@
+# User Stories 
+
 *US-01.01.01
 Title: Join Waiting List
-Story: As an entrant, I want to join the waiting list for a specific event so that I can have a chance to participate.
+User Story: As an entrant, I want to join the waitlist for a specific event so I can have a chance to participate.
 Story Points: 3
 Risk: Medium
 Release: Halfway checkpoint 
 
-*US-01.01.02
 
+*US-01.01.02
 Title: Leave Waiting List
-Story: As an entrant, I want to leave the waiting list for a specific event so that I can withdraw my participation.
+User Story: As an entrant, I want to leave the waiting list for a specific event so that I can withdraw my participation.
 Story Points: 2
 Risk: Low
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
+
 
 *US-01.01.03
-
 Title: View Available Events
+User Story: As an entrant, I want to view a list of all available events, including their details and registration status, so that I can decide which events I am eligible for and interested in joining. 
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-01.02.01
-
 Title: Provide Personal Information
+User Story: As an entrant, I want to provide my personal information (such as name, contact details, and other required fields) so that organizers can identify me and contact me if I am selected. 
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-01.02.04
-
 Title: Delete Profile
+User Story:As an entrant, I want to delete my profile and associated data so that I can permanently remove my personal information from the system. 
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-01.04.01
-
 Title: Receive Win Notification
+User Story:
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-01.04.02
 
@@ -74,43 +77,41 @@ Release: Half-way checkpoint
 Title: Device Identification
 Story Points: 5
 Risk: High
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
-ORGANIZER STORIES
+# ORGANIZER STORIES
+
 *US-02.01.01
-
 Title: Create Event and Generate QR Code
 Story Points: 8
 Risk: High
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-02.01.04
 
 Title: Set Registration Period
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-02.02.01
 
 Title: View Waiting List
 Story Points: 3
 Risk: Low
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-02.03.01
-
 Title: Limit Waiting List Size
 Story Points: 5
 Risk: Medium
-Release: Half-way checkpoint 
+Release: Halfway checkpoint 
 
 *US-02.04.02
-
 Title: Update Event Poster
 Story Points: 3
 Risk: Medium
-Release: Half-way checkpoint ✅
+Release: Halfway checkpoint
 
 *US-02.05.01
 
