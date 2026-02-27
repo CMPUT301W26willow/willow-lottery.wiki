@@ -28,3 +28,36 @@ CRC cards
 - Regarding the Deadline, we are allowed to set a final deadline where it auto-closes without Organiser intervention
 - For figma we can combine the cards and the ui mockup to make a use mockup- storyboard it 
 - Story board should be exhaustive and cover everything in the user stories.
+# Meeting 3
+Project Backlog
+Update all the issues to have project priorities attached.
+
+Ui mockups
+Pretty good, ideally we also want to be able to point at a specific point and say this story 
+is reflected by this screen(Check feedback)
+Ui is great start, make sure to start sooner rather than later
+
+Meeting minutes is good
+
+Biggest things for part 3
+>Make sure the users stories are 50% done by submission
+>Quite a few more deliverables.
+>Adress the feedback given by TA
+
+
+Have the code implemented for the stories marked as complete and make sure they have associated tests, 
+>Writing tests as you complete a task is typically easier
+
+Make sure any class has a associated JAVDOC
+Create a UML class doc based off the crc cards
+
+Make sure any UI change is justifiable and reflected by the mockups.
+
+Sprint planning
+>any changes week to week will be looked at
+
+first period following deadling is a quick demo to ta to see if weve actually completed the requirements.
+
+Once again make sure That all work is contained to GitHub or put onto GitHub
+
+For next lab period come with questions regarding implementation.
