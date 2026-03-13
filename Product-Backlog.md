@@ -1,10 +1,9 @@
 # Midway Checkpoint
 
-Release 1 – Half-Way Checkpoint
 Entrant Stories
 US-01.01.01 – Join Waiting List
 
-Story: As an entrant, I want to join the waiting list for a specific event so that I can have a chance to participate.
+## Story: As an entrant, I want to join the waiting list for a specific event so that I can have a chance to participate.
 Story Points: 3
 Risk: Medium
 Release: Half-way checkpoint
