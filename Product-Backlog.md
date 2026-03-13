@@ -1,3 +1,5 @@
+# Midway Checkpoint
+
 Release 1 – Half-Way Checkpoint
 Entrant Stories
 US-01.01.01 – Join Waiting List
