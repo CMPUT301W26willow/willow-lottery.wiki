@@ -1,12 +1,28 @@
 # Midway Checkpoint
 
-Entrant Stories
+# Entrant Stories
 ## US-01.01.01 – Join Waiting List
 
 Story: As an entrant, I want to join the waiting list for a specific event so that I can have a chance to participate.
 Story Points: 3
 Risk: Medium
 Release: Half-way checkpoint
+
+## US-01.02.02 – Update Profile
+
+Story: As an entrant, I want to update my name, email, and contact information so that my profile remains accurate.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-01.02.03 – View Registration History
+
+Story: 
+
+As an entrant, I want to view a history of events I registered for and see whether I was selected or not so that I can track my participation.
+Story Points: 5
+Risk: Medium
+Release: Final
 
 ## US-01.01.02 – Leave Waiting List
 
@@ -127,23 +143,6 @@ Story: As an organizer, I want to cancel entrants who do not respond within the 
 Story Points: 5
 Risk: Medium
 Release: Half-way checkpoint
-
-# Entrant Stories
-## US-01.02.02 – Update Profile
-
-Story: As an entrant, I want to update my name, email, and contact information so that my profile remains accurate.
-Story Points: 3
-Risk: Low
-Release: Final
-
-## US-01.02.03 – View Registration History
-
-Story: 
-
-As an entrant, I want to view a history of events I registered for and see whether I was selected or not so that I can track my participation.
-Story Points: 5
-Risk: Medium
-Release: Final
 
 # Organizer Stories
 ## US-02.02.02 – View Entrant Map
