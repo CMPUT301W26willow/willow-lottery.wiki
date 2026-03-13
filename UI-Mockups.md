@@ -1,10 +1,12 @@
 # User Storyboard
-<img width="800" height="600" alt="User Storyboard" src="https://github.com/user-attachments/assets/e5642ce6-df1f-449f-85b0-22a0be9d8ddb" />
+<img width="6408" height="3168" alt="Group 37214" src="https://github.com/user-attachments/assets/23014a1f-6f9b-45a4-a136-77ac158db7b1" />
+
 
 # Organizer Storyboard
 
-<img width="600" height="600" alt="Organizer Storyboard" src="https://github.com/user-attachments/assets/fd13eae5-fb35-43a6-a71e-daa3e24f6367" />
+<img width="5600" height="6372" alt="Group 37212" src="https://github.com/user-attachments/assets/6d7974b0-4ecc-45c5-8f1c-c7b1338787f3" />
+
 
 # Admin Storyboard
 
-<img width="600" height="600" alt="Admin Storyboard" src="https://github.com/user-attachments/assets/c6ef08ce-d22a-475f-b4d7-be43f7e8be6f" />
+<img width="3408" height="3992" alt="Group 37213" src="https://github.com/user-attachments/assets/05223267-a883-40fb-8752-dd7447e80938" />
