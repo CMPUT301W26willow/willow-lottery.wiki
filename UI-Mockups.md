@@ -1,5 +1,5 @@
 # User Storyboard
-<img width="6408" height="3168" alt="Group 37214" src="https://github.com/user-attachments/assets/23014a1f-6f9b-45a4-a136-77ac158db7b1" />
+<img width="100" height="100" alt="Group 37214" src="https://github.com/user-attachments/assets/23014a1f-6f9b-45a4-a136-77ac158db7b1" />
 
 
 # Organizer Storyboard
