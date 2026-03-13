@@ -4,7 +4,7 @@
 
 # Organizer Storyboard
 
-<img width="100" height="800" alt="Group 37212" src="https://github.com/user-attachments/assets/6d7974b0-4ecc-45c5-8f1c-c7b1338787f3" />
+<img width="1000" height="800" alt="Group 37212" src="https://github.com/user-attachments/assets/6d7974b0-4ecc-45c5-8f1c-c7b1338787f3" />
 
 
 # Admin Storyboard
