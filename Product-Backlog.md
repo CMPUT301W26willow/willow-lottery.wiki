@@ -144,7 +144,6 @@ Story Points: 5
 Risk: Medium
 Release: Half-way checkpoint
 
-# Organizer Stories
 ## US-02.02.02 – View Entrant Map
 
 Story: As an organizer, I want to see on a map where entrants joined from so that I can analyze geographic participation.
