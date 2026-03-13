@@ -31,7 +31,7 @@ Release: Half-way checkpoint
 
 ## US-01.02.04 – Delete Profile
 
-## Story: As an entrant, I want to delete my profile if I no longer wish to use the app so that my data is removed from the system.
+Story: As an entrant, I want to delete my profile if I no longer wish to use the app so that my data is removed from the system.
 Story Points: 5
 Risk: Medium
 Release: Half-way checkpoint
