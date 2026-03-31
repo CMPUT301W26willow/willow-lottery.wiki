@@ -65,15 +65,15 @@ For next lab period come with questions regarding implementation.
 # Meeting 4 19-03-2026
 
 ## Demo
--The demo is a part of the part four mark
--3-5 minutes to demo
--Treat it more like a product sale and not a full explanation
--Highlight the most polished features first
--Every Group must do it
--Have fun
--Demo selection is either by lotto or just tas picking
-- Use the projector before demo to learn how to set up
+* The demo is a part of the part four mark
+* 3-5 minutes to demo
+* Treat it more like a product sale and not a full explanation
+* Highlight the most polished features first
+* Every Group must do it
+* Have fun
+* Demo selection is either by lotto or just tas picking
+*  Use the projector before demo to learn how to set up
 
 ## Wow Factor
--We picked by random num
--Doing number 
+* We picked by random num
+* Doing number 2
