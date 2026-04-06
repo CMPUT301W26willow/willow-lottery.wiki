@@ -235,8 +235,54 @@ Story Points: 2
 Risk: Low
 Release: Final
 
-US-02.06.05 – Export Entrants List
+## US-02.06.05 – Export Entrants List
 
+Story: As an organizer, I want to export the final list of entrants in CSV format so that I can use the data externally.
+Story Points: 5
+Risk: Medium
+Release: Final
+
+## US-02.07.01 – Notify Waiting List
+
+Story: As an organizer, I want to send notifications to all entrants on the waiting list so that I can communicate updates.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-02.07.02 – Notify Selected Entrants (Bulk)
+
+Story: As an organizer, I want to send notifications to all selected entrants so that they are informed efficiently.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-02.07.03 – Notify Cancelled Entrants
+
+Story: As an organizer, I want to notify cancelled entrants so that they are aware of their status.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-02.08.01 – Delete Comments
+
+Story: As an organizer, I want to delete inappropriate comments so that I can moderate event discussions.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-02.08.02 – Comment on Events
+
+Story: As an organizer, I want to comment on events so that I can communicate with entrants.
+Story Points: 2
+Risk: Low
+Release: Final
+
+## US-02.09.01 – Assign Co-organizer
+
+Story: As an organizer, I want to assign a co-organizer so that I can share event management responsibilities.
+Story Points: 5
+Risk: Medium
+Release: Final
 
 ## US-02.02.01 – View Waiting List
 
@@ -306,4 +352,76 @@ Release: Final
 Story: As an organizer, I want to draw a replacement entrant when someone cancels so that the event remains full.
 Story Points: 8
 Risk: High
+Release: Final
+
+# Admin Stories
+
+## US-03.01.01 – Remove Events
+
+Story: As an administrator, I want to remove events so that inappropriate content is not displayed.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-03.02.01 – Remove Profiles
+
+Story: As an administrator, I want to remove profiles so that policy violations can be enforced.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-03.03.01 – Remove Images
+
+Story: As an administrator, I want to remove images so that inappropriate media is controlled.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-03.04.01 – Browse Events
+
+Story: As an administrator, I want to browse events so that I can monitor platform activity.
+Story Points: 2
+Risk: Low
+Release: Final
+
+## US-03.05.01 – Browse Profiles
+
+Story: As an administrator, I want to browse profiles so that I can review user activity.
+Story Points: 2
+Risk: Low
+Release: Final
+
+## US-03.06.01 – Browse Images
+
+Story: As an administrator, I want to browse uploaded images so that I can moderate content.
+Story Points: 2
+Risk: Low
+Release: Final
+
+## US-03.07.01 – Remove Organizers
+
+Story: As an administrator, I want to remove organizers who violate policies so that the platform remains safe.
+Story Points: 5
+Risk: Medium
+Release: Final
+
+## US-03.08.01 – Review Notification Logs
+
+Story: As an administrator, I want to review logs of notifications so that I can audit system activity.
+Story Points: 5
+Risk: Medium
+Release: Final
+
+## US-03.09.01 – Admin Multi-role Access
+
+Story: As an administrator, I want to act as an organizer or entrant so that I can fully manage the system.
+Story Points: 5
+Risk: High
+Release: Final
+
+## US-03.10.01 – Remove Comments
+
+Story: As an administrator, I want to remove comments that violate policy so that content remains appropriate.
+Story Points: 3
+Risk: Medium
 Release: Final
