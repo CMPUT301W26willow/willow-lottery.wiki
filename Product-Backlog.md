@@ -24,9 +24,7 @@ Release: Final
 
 ## US-01.02.03 – View Registration History
 
-Story: 
-
-As an entrant, I want to view a history of events I registered for and see whether I was selected or not so that I can track my participation.
+Story: As an entrant, I want to view a history of events I registered for and see whether I was selected or not so that I can track my participation.
 Story Points: 5
 Risk: Medium
 Release: Final
