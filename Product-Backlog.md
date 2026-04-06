@@ -1,4 +1,4 @@
-# Midway Checkpoint
+# Final Checkpoint
 
 # Entrant Stories
 ## US-01.01.01 – Join Waiting List
@@ -15,6 +15,13 @@ Story Points: 3
 Risk: Low
 Release: Final
 
+## US-01.01.04 – Filter Events
+
+Story: As an entrant, I want to filter events based on my availability and event capacity so that I can find events that fit my schedule and preferences.
+Story Points: 5
+Risk: Medium
+Release: Final
+
 ## US-01.02.03 – View Registration History
 
 Story: 
@@ -24,6 +31,41 @@ Story Points: 5
 Risk: Medium
 Release: Final
 
+## US-01.01.05 – Search Events
+
+Story: As an entrant, I want to search for events by keyword so that I can find events based on my interests.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-01.01.06 – Search and Filter Events
+
+Story: As an entrant, I want to use keyword search with filtering so that I can narrow down event results effectively.
+Story Points: 5
+Risk: Medium
+Release: Final
+
+## US-01.04.03 – Opt Out of Notifications
+
+Story: As an entrant, I want to opt out of receiving notifications so that I can control my notification preferences.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-01.05.03 – Decline Invitation
+
+Story: As an entrant, I want to decline an invitation when selected so that I can opt out of participating in the event.
+Story Points: 2
+Risk: Low
+Release: Half-way checkpoint
+
+## US-01.05.04 – View Waiting List Count
+
+Story: As an entrant, I want to know how many total entrants are on the waiting list so that I can understand my chances of being selected.
+Story Points: 3
+Risk: Low
+Release: Final
+
 ## US-01.01.02 – Leave Waiting List
 
 Story: As an entrant, I want to leave the waiting list for a specific event so that I can withdraw my participation.
@@ -31,12 +73,61 @@ Story Points: 2
 Risk: Low
 Release: Half-way checkpoint
 
+## US-01.05.06 – Private Event Invitation Notification
+
+Story: As an entrant, I want to receive a notification when I am invited to join a private event so that I am aware of exclusive opportunities.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-01.05.07 – Respond to Private Event Invitation
+
+Story: As an entrant, I want to accept or decline an invitation to join a private event so that I can control my participation.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-01.06.01 – View Event via QR Code
+
+Story: As an entrant, I want to view event details by scanning a promotional QR code so that I can quickly access event information.
+Story Points: 5
+Risk: Medium
+Release: Half-way checkpoint
+
+## US-01.06.02 – Sign Up from Event Details
+
+Story: As an entrant, I want to sign up for an event directly from the event details page so that I can easily join the waiting list.
+Story Points: 3
+Risk: Low
+Release: Half-way checkpoint
+
+## US-01.08.01 – Post Comment
+
+Story: As an entrant, I want to post a comment on an event so that I can share feedback or ask questions.
+Story Points: 3
+Risk: Medium
+Release: Final
+
+## US-01.08.02 – View Comments
+
+Story: As an entrant, I want to view comments on an event so that I can see feedback from other users.
+Story Points: 2
+Risk: Low
+Release: Final
+
 ## US-01.01.03 – View Available Events
 
 Story: As an entrant, I want to see a list of events that I can join so that I can choose which ones interest me.
 Story Points: 3
 Risk: Low
 Release: Half-way checkpoint
+
+## US-01.09.01 – Co-organizer Invitation Notification
+
+Story: As an entrant, I want to receive a notification if I am invited to be a co-organizer so that I can respond to the role invitation.
+Story Points: 3
+Risk: Medium
+Release: Final
 
 ## US-01.02.01 – Provide Personal Information
 
