@@ -249,7 +249,7 @@ Story Points: 3
 Risk: Medium
 Release: Final
 
-## US-02.07.02 – Notify Selected Entrants (Bulk)
+## US-02.07.02 – Notify Selected Entrants 
 
 Story: As an organizer, I want to send notifications to all selected entrants so that they are informed efficiently.
 Story Points: 3
