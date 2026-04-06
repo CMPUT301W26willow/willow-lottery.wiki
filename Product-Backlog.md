@@ -193,6 +193,51 @@ Story Points: 8
 Risk: High
 Release: Half-way checkpoint
 
+## US-02.01.02 – Create Private Event
+
+Story: As an organizer, I want to create a private event so that only invited users can participate.
+Story Points: 5
+Risk: Medium
+Release: Final
+
+## US-02.01.03 – Invite to Private Event
+
+Story: As an organizer, I want to invite specific entrants to a private event so that I can control who joins.
+Story Points: 5
+Risk: High
+Release: Final
+
+## US-02.01.04 – Set Registration Period
+
+Story: As an organizer, I want to set a registration period so that entrants can only join within a specific timeframe.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-02.03.01 – Limit Waiting List Size
+
+Story: As an organizer, I want to limit the number of entrants on the waiting list so that I can control event demand.
+Story Points: 3
+Risk: Low
+Release: Final
+
+## US-02.04.01 – Upload Event Poster
+
+Story: As an organizer, I want to upload an event poster so that I can provide visual information to entrants.
+Story Points: 3
+Risk: Low
+Release: Half-way checkpoint
+
+## US-02.06.02 – View Cancelled Entrants
+
+Story: As an organizer, I want to view cancelled entrants so that I can track who is no longer participating.
+Story Points: 2
+Risk: Low
+Release: Final
+
+US-02.06.05 – Export Entrants List
+
+
 ## US-02.02.01 – View Waiting List
 
 Story: As an organizer, I want to view the list of entrants who joined my event waiting list so that I can monitor participation.
