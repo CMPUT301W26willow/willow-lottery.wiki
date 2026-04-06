@@ -1,5 +1,10 @@
 # Final Checkpoint
 
+# Chosen Wow Factor
+## Commenting system
+Can reply to a comment and make comment threads
+React to a comment
+
 # Entrant Stories
 ## US-01.01.01 – Join Waiting List
 
